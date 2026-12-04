@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=OpenFlexOS ProjectM Preset Manager
+Comment=Browse and preview ProjectM presets
+Exec=python /etc/openflexos/usr/local/bin/OpenFlexOS_ProjectM_PresetManager.py
+Icon=applications-multimedia
+Terminal=false
+Type=Application
+Categories=AudioVideo;
